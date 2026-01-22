@@ -4,3 +4,5 @@ tasks.md
 build/
 *cache*
 *.log
+config.bat
+node_modules
